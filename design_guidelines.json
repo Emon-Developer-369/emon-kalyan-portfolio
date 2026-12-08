@@ -1,0 +1,227 @@
+{
+  "theme": {
+    "name": "Midnight Ember — Luxury Developer Edition",
+    "mode": "dark",
+    "aesthetic": "Cinematic, anime-inspired luxury dark developer portfolio with electric ember accents, torii moonlight silhouettes, and tactile micro-interactions"
+  },
+  "colors": {
+    "canvas_base": "#070707",
+    "canvas_secondary": "#0A0A0A",
+    "surface_card": "#111111",
+    "surface_elevated": "#161616",
+    "surface_overlay": "rgba(10, 10, 10, 0.75)",
+    "accent_primary": "#FF7417",
+    "accent_glow": "rgba(255, 116, 23, 0.35)",
+    "accent_subtle": "rgba(255, 116, 23, 0.12)",
+    "border_subtle": "rgba(255, 255, 255, 0.08)",
+    "border_accent": "rgba(255, 116, 23, 0.4)",
+    "text_primary": "#F5F5F7",
+    "text_secondary": "#A1A1AA",
+    "text_muted": "#71717A",
+    "forbidden_colors": ["#7351B7", "#1B93A4", "generic purple gradients"]
+  },
+  "typography": {
+    "display_font": "Outfit, Clash Display, Cabinet Grotesk, sans-serif",
+    "body_font": "IBM Plex Sans, DM Sans, sans-serif",
+    "code_font": "JetBrains Mono, Fira Code, monospace",
+    "hierarchy": {
+      "hero_h1": "text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight leading-tight",
+      "section_h2": "text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight",
+      "card_h3": "text-xl sm:text-2xl font-semibold",
+      "eyebrow": "text-xs uppercase tracking-[0.25em] text-[#FF7417] font-mono",
+      "body": "text-base text-zinc-400 leading-relaxed",
+      "body_small": "text-sm text-zinc-500 leading-normal"
+    }
+  },
+  "layout_and_grids": {
+    "container_max_width": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "section_spacing": "py-24 sm:py-32",
+    "navigation_height": "h-20",
+    "nav_style": "sticky top-0 z-50 backdrop-blur-xl bg-[#070707]/80 border-b border-white/[0.08] px-6 transition-all duration-300",
+    "hero_layout": "grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center min-h-[calc(100vh-5rem)]",
+    "hero_split": {
+      "left_col": "lg:col-span-7 flex flex-col justify-center space-y-8 z-10",
+      "right_col": "lg:col-span-5 relative flex items-center justify-center"
+    },
+    "bento_about_grid": "grid grid-cols-1 md:grid-cols-3 gap-6",
+    "skills_grid": "grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6",
+    "projects_grid": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+  },
+  "image_urls": {
+    "hero_cinematic_developer": {
+      "url": "https://images.unsplash.com/photo-1759576865612-365f4c5a7c77?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMzN8MHwxfHNlYXJjaHwzfHxhbmltZSUyMGRldmVsb3BlciUyMGRhcmslMjBjaW5lbWF0aWN8ZW58MHx8fHwxNzk2NzQzNzYyfDA&ixlib=rb-4.1.0&q=85",
+      "category": "Hero Section Right Visual",
+      "description": "Cinematic anime-inspired young developer in deep atmospheric dark studio with screens, perfect for parallax anime hero composition"
+    },
+    "about_moonlit_torii": {
+      "url": "https://images.unsplash.com/photo-1771893327514-842e33b8bf85?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2OTV8MHwxfHNlYXJjaHwyfHx0b3JpaSUyMGdhdGUlMjBtb29uJTIwbmlnaHQlMjBzaWxob3VldHRlfGVufDB8fHx8MTc5Njc0Mzc2Mnww&ixlib=rb-4.1.0&q=85",
+      "category": "About Section Atmospheric Visual",
+      "description": "Mystical moonlit torii gate silhouette in foggy night forest, matching the client requested anime atmosphere for the About story panel"
+    },
+    "gamer_setup_card": {
+      "url": "https://images.pexels.com/photos/33888383/pexels-photo-33888383.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "category": "About Section Gamer Feature Card",
+      "description": "Atmospheric glowing dark gaming setup with ember tones, representing passion for coding and gaming"
+    }
+  },
+  "client_profile": {
+    "name": "Emon Kalyan",
+    "institution": "Polaris School of Technology",
+    "batch": "2026-2030",
+    "role": "First-Year Developer & Lifelong Learner",
+    "focus_areas": ["Web Development", "Python", "Data Structures & Algorithms (DSA)"],
+    "monogram": "EK",
+    "socials": {
+      "linkedin": "https://www.linkedin.com/in/emon-kalyan-5a702b436",
+      "whatsapp": "+91 8509260736",
+      "emails": [
+        "pokemonultra262@gmail.com",
+        "emonkalyan369@gmail.com",
+        "ninetaile262@gmail.com"
+      ]
+    }
+  },
+  "components_and_sections": [
+    {
+      "section_id": "navbar",
+      "title": "Minimal Monogram Navigation",
+      "description": "Fixed/sticky glass header with 'EK' ember monogram emblem, desktop links (Home, About, Skills, Projects, Contact), 'Let's Talk' accent pill CTA, and animated mobile drawer menu.",
+      "testid_list": [
+        "nav-header",
+        "nav-monogram-logo",
+        "nav-link-home",
+        "nav-link-about",
+        "nav-link-skills",
+        "nav-link-projects",
+        "nav-link-contact",
+        "nav-cta-talk",
+        "nav-mobile-menu-toggle",
+        "nav-mobile-drawer"
+      ]
+    },
+    {
+      "section_id": "hero",
+      "title": "Cinematic Hero: Split Canvas Reveal",
+      "description": "Masked line-by-line staggered reveal. Left: Eyebrow '00 / INTRODUCTION', 'Hi, I'm Emon Kalyan' with Kalyan highlighted in electric ember (#FF7417). Tagline 'Building the Digital Future.' Subline 'First-year developer at Polaris School of Technology (2026-2030), passionate about web development, Python, and DSA.' Dual CTAs ('Explore My Work' button + 'Let's Connect' secondary button). Social shortcuts for LinkedIn and WhatsApp. Right: Parallax anime developer frame with subtle ember particle canvas and 1px glowing orange perimeter stroke.",
+      "testid_list": [
+        "hero-section",
+        "hero-eyebrow",
+        "hero-title",
+        "hero-tagline",
+        "hero-subline",
+        "hero-cta-work",
+        "hero-cta-connect",
+        "hero-social-linkedin",
+        "hero-social-whatsapp",
+        "hero-visual-card",
+        "hero-scroll-indicator"
+      ]
+    },
+    {
+      "section_id": "marquee_strip",
+      "title": "Editorial Ember Ticker",
+      "description": "Slow, elegant editorial ribbon with low-contrast dark charcoal and ember accents: 'POLARIS SCHOOL OF TECHNOLOGY • WEB DEVELOPMENT • PYTHON • DATA STRUCTURES & ALGORITHMS • GAMING • LIFELONG LEARNER • CODE • CREATE • INNOVATE'",
+      "testid_list": [
+        "editorial-marquee-strip"
+      ]
+    },
+    {
+      "section_id": "about",
+      "title": "01 / ABOUT ME — Turning Ideas Into Reality",
+      "description": "Narrative about Emon's journey at Polaris School of Technology. Authentic bio as curious developer navigating modern tech, Python, frontend, backend foundations, DSA problem solving, and gaming. Bento composition featuring 3 high-impact cards: (1) Developer [Frontend + Backend], (2) Gamer [Always at it!], (3) Lifelong Learner [Always Improving], integrated alongside the moonlit torii atmospheric visual.",
+      "testid_list": [
+        "about-section",
+        "about-heading",
+        "about-bio-text",
+        "about-card-developer",
+        "about-card-gamer",
+        "about-card-learner",
+        "about-visual-torii"
+      ]
+    },
+    {
+      "section_id": "skills",
+      "title": "02 / TECH STACK — Technologies I Work With",
+      "description": "Eight curated tech stack cards with custom SVGs/icons and ember glow on hover: HTML5, CSS3, JavaScript (ES6+), React.js, Node.js, Python 3, DSA (Algorithms), Git & GitHub. Honest learning journey roadmap without fake percentages: (1) Frontend Foundations, (2) Programming with Python, (3) Problem Solving / DSA, (4) Version Control & Workflow.",
+      "testid_list": [
+        "skills-section",
+        "skills-heading",
+        "skill-card-html",
+        "skill-card-css",
+        "skill-card-javascript",
+        "skill-card-react",
+        "skill-card-nodejs",
+        "skill-card-python",
+        "skill-card-dsa",
+        "skill-card-git",
+        "learning-timeline-container",
+        "timeline-item-frontend",
+        "timeline-item-python",
+        "timeline-item-dsa",
+        "timeline-item-git"
+      ]
+    },
+    {
+      "section_id": "projects",
+      "title": "03 / PROJECTS — My Recent Projects",
+      "description": "Awwwards-inspired project gallery featuring real GitHub repositories & showcase prototypes: (1) Personal Portfolio Site (Midnight Ember Edition), (2) Python DSA Algorithms Vault, (3) Polaris Tech Hub interactive prototype, plus clearly-styled 'Project Coming Soon' reservation cards with glowing dashed borders and status beacons.",
+      "testid_list": [
+        "projects-section",
+        "projects-heading",
+        "project-card-portfolio",
+        "project-card-python-dsa",
+        "project-card-polaris-hub",
+        "project-card-placeholder-1",
+        "project-card-placeholder-2"
+      ]
+    },
+    {
+      "section_id": "contact",
+      "title": "04 / CONTACT — Let's Build Something Together",
+      "description": "Two-column contact module. Left: Direct access cards featuring all three client emails (pokemonultra262@gmail.com, emonkalyan369@gmail.com, ninetaile262@gmail.com), LinkedIn handle link, and direct WhatsApp chat trigger (+91 8509260736). Right: Interactive glass form with inputs for Name, Email, Subject (optional), and Message, connected to FastAPI backend endpoint /api/contact with Sonner toast feedback.",
+      "testid_list": [
+        "contact-section",
+        "contact-heading",
+        "contact-email-card-1",
+        "contact-email-card-2",
+        "contact-email-card-3",
+        "contact-linkedin-link",
+        "contact-whatsapp-link",
+        "contact-form",
+        "contact-input-name",
+        "contact-input-email",
+        "contact-input-subject",
+        "contact-input-message",
+        "contact-submit-button"
+      ]
+    },
+    {
+      "section_id": "footer",
+      "title": "Footer & Back To Top",
+      "description": "Deep charcoal footer with 1px ember top border, '© 2026 Emon Kalyan. All rights reserved.', motto 'Code • Create • Innovate', and a smooth back-to-top floating button.",
+      "testid_list": [
+        "footer-container",
+        "footer-copyright",
+        "footer-motto",
+        "footer-back-to-top-button"
+      ]
+    }
+  ],
+  "motion_and_visual_enhancers": {
+    "framer_motion_rules": [
+      "Stagger children on scroll reveal (staggerChildren: 0.1, delayChildren: 0.05)",
+      "Card hover effects: translateY(-4px), borderColor: rgba(255, 116, 23, 0.4), subtle box-shadow with ember glow",
+      "Masked line-by-line reveal on hero headers using overflow-hidden wrapper and motion.span translateY(100% -> 0)",
+      "Always respect prefers-reduced-motion using useReducedMotion hook"
+    ],
+    "ember_canvas_effect": "A lightweight HTML5 canvas particle script rendering gentle floating ember motes drifting upward with warm orange luminescence (#FF7417)",
+    "smooth_scroll": "Smooth anchor scrolling with offset calculation for the sticky header height (80px)"
+  },
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": {
+    "anti_ai_slop": "Do not build generic centered SaaS cards or standard template cards. Keep asymmetrical tension, crisp 1px borders with dark tinted glass, and distinctive high-contrast typography.",
+    "no_purple_gradients": "Strictly forbidden to use #7351B7 or generic purple gradients. Use near-black (#070707, #0A0A0A) canvas with electric ember (#FF7417) and charcoal panels.",
+    "test_attributes": "All clickable buttons, inputs, links, cards, and headings MUST include their exact data-testid from the list.",
+    "mobile_rules": "All navigation and cards must stack cleanly on mobile viewports. Max image height 80vh on mobile. Smooth touch targets >= 44px.",
+    "toast_integration": "Use sonner for instant toast feedback on message transmission and contact link copy actions."
+  }
+}

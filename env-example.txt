@@ -1,0 +1,33 @@
+# =============================================================
+# EMON KALYAN PORTFOLIO — ENVIRONMENT VARIABLE TEMPLATE
+# NEVER commit real .env files or share secrets.
+# =============================================================
+
+# ---------- Frontend (React / Vercel) -> frontend/.env ----------
+REACT_APP_SUPABASE_URL="https://YOUR_PROJECT_REF.supabase.co"
+REACT_APP_SUPABASE_ANON_KEY="YOUR_SUPABASE_ANON_KEY"
+# Optional local FastAPI fallback (when running without Supabase)
+REACT_APP_BACKEND_URL="http://localhost:8001"
+
+# ---------- Supabase Edge Function Secrets (set via `supabase secrets set`) ----------
+# SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY are automatically injected by Supabase
+RESEND_API_KEY="re_REPLACE_WITH_RESEND_API_KEY"
+RESEND_FROM_EMAIL="Midnight Ember <onboarding@resend.dev>"
+ADMIN_NOTIFY_EMAIL="emonkalyan369@gmail.com"
+SITE_URL="https://your-portfolio.vercel.app"
+ALLOWED_ORIGINS="https://your-portfolio.vercel.app,http://localhost:3000"
+SEND_VISITOR_ACK="false"
+
+# ---------- Migration Script / Optional Local FastAPI -> backend/.env ----------
+SUPABASE_URL="https://YOUR_PROJECT_REF.supabase.co"
+SUPABASE_SERVICE_ROLE_KEY="REPLACE_WITH_SERVICE_ROLE_KEY"
+MONGO_URL="mongodb://localhost:27017"
+DB_NAME="test_database"
+CORS_ORIGINS="http://localhost:3000,http://127.0.0.1:3000"
+JWT_SECRET="REPLACE_WITH_RANDOM_64_CHAR_HEX"
+ADMIN_EMAIL="emonkalyan369@gmail.com"
+ADMIN_PASSWORD="REPLACE_WITH_STRONG_PASSWORD"
+COOKIE_SECURE="false"
+EMERGENT_EMAIL_KEY=""
+EMAIL_FROM_NAME="Midnight Ember"
+EMAIL_REPLY_TO="emonkalyan369@gmail.com"
